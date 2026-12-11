@@ -1,0 +1,961 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 671B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 2.7s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 185B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 1.86kB done
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/library/python:3.12-slim@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b
+#5 resolve docker.io/library/python:3.12-slim@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b 0.0s done
+#5 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0B / 248B 0.2s
+#5 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.2s done
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0B / 12.12MB 0.3s
+#5 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0B / 1.29MB 0.2s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0B / 29.84MB 0.2s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 2.10MB / 12.12MB 0.8s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 6.29MB / 12.12MB 0.9s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 9.44MB / 12.12MB 1.1s
+#5 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 1.2s done
+#5 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 1.1s done
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 2.10MB / 29.84MB 1.2s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 4.19MB / 29.84MB 1.4s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 6.29MB / 29.84MB 1.5s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 11.53MB / 29.84MB 1.7s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 14.68MB / 29.84MB 1.8s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 18.87MB / 29.84MB 2.0s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 24.12MB / 29.84MB 2.1s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 28.31MB / 29.84MB 2.3s
+#5 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 2.3s done
+#5 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#5 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 1.8s done
+#5 DONE 4.2s
+
+#5 [1/6] FROM docker.io/library/python:3.12-slim@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b
+#5 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6
+#5 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.2s done
+#5 DONE 4.4s
+
+#5 [1/6] FROM docker.io/library/python:3.12-slim@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b
+#5 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+#5 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.8s done
+#5 DONE 5.2s
+
+#5 [1/6] FROM docker.io/library/python:3.12-slim@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b
+#5 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0.0s done
+#5 DONE 5.2s
+
+#6 [2/6] RUN useradd --system --no-create-home appuser
+#6 DONE 0.4s
+
+#7 [3/6] WORKDIR /app
+#7 DONE 0.1s
+
+#8 [4/6] COPY requirements.txt .
+#8 DONE 0.0s
+
+#9 [5/6] RUN pip install --no-cache-dir -r requirements.txt
+#9 2.997 Collecting flask==3.1.2 (from -r requirements.txt (line 1))
+#9 3.232   Downloading flask-3.1.2-py3-none-any.whl.metadata (3.2 kB)
+#9 3.552 Collecting psycopg2-binary==2.9.10 (from -r requirements.txt (line 2))
+#9 3.599   Downloading psycopg2_binary-2.9.10-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#9 3.712 Collecting gunicorn==26.2.0 (from -r requirements.txt (line 3))
+#9 3.776   Downloading gunicorn-26.2.0-py3-none-any.whl.metadata (5.5 kB)
+#9 3.911 Collecting blinker>=1.9.0 (from flask==3.1.2->-r requirements.txt (line 1))
+#9 3.973   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+#9 4.075 Collecting click>=8.1.3 (from flask==3.1.2->-r requirements.txt (line 1))
+#9 4.132   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#9 4.218 Collecting itsdangerous>=2.2.0 (from flask==3.1.2->-r requirements.txt (line 1))
+#9 4.277   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#9 4.361 Collecting jinja2>=3.1.2 (from flask==3.1.2->-r requirements.txt (line 1))
+#9 4.424   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#9 4.656 Collecting markupsafe>=2.1.1 (from flask==3.1.2->-r requirements.txt (line 1))
+#9 4.724   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#9 4.845 Collecting werkzeug>=3.1.0 (from flask==3.1.2->-r requirements.txt (line 1))
+#9 4.901   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+#9 4.984 Downloading flask-3.1.2-py3-none-any.whl (103 kB)
+#9 5.128 Downloading psycopg2_binary-2.9.10-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
+#9 5.320    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 20.1 MB/s eta 0:00:00
+#9 5.371 Downloading gunicorn-26.2.0-py3-none-any.whl (228 kB)
+#9 5.430 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+#9 5.484 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#9 5.557 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#9 5.632 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#9 5.709 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#9 5.770 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+#9 5.918 Installing collected packages: psycopg2-binary, markupsafe, itsdangerous, gunicorn, click, blinker, werkzeug, jinja2, flask
+#9 7.001 Successfully installed blinker-1.9.0 click-8.5.1 flask-3.1.2 gunicorn-26.2.0 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 psycopg2-binary-2.9.10 werkzeug-3.1.9
+#9 7.001 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 7.392 
+#9 7.392 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#9 7.392 [notice] To update, run: pip install --upgrade pip
+#9 DONE 7.6s
+
+#10 [6/6] COPY app.py .
+#10 DONE 0.0s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 2.8s done
+#11 exporting manifest sha256:de71056de423732b40dcc8186ba072fe53be6c332f08bc8b37df89bcb42cf54c done
+#11 exporting config sha256:b16905748f9b09ee50510a11277ddc4324a1530bd50418ef291cf3e53aa4afcb done
+#11 exporting attestation manifest sha256:9df6525b51b04766ad4b0f93e6d36d95be189352abd7930b0fa37adbe1e4f474 done
+#11 exporting manifest list sha256:d2cc0b24a2a48a95cc0ef7e46bacec2ed03f65ef6a410b5976f0d4c3c960c514 done
+#11 naming to docker.io/library/breach-checker-backend:prod done
+#11 unpacking to docker.io/library/breach-checker-backend:prod
+#11 unpacking to docker.io/library/breach-checker-backend:prod 0.5s done
+#11 DONE 3.3s
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.distroless
+#1 transferring dockerfile: 424B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for gcr.io/distroless/python3-debian13:nonroot
+#2 ...
+
+#3 [internal] load metadata for docker.io/library/python:3.13-slim
+#3 DONE 1.1s
+
+#2 [internal] load metadata for gcr.io/distroless/python3-debian13:nonroot
+#2 DONE 2.3s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 185B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 63B done
+#5 DONE 0.0s
+
+#6 [deps 1/4] FROM docker.io/library/python:3.13-slim@sha256:7249d5587b78209a006dc4a3b5340678f84ea729239193aa559962cd8c1fce50
+#6 resolve docker.io/library/python:3.13-slim@sha256:7249d5587b78209a006dc4a3b5340678f84ea729239193aa559962cd8c1fce50 0.0s done
+#6 sha256:c088b11f575c53e71a48f8de0cfa600db1494dca79ea344a688fef8f5db5adde 0B / 248B 0.2s
+#6 sha256:c088b11f575c53e71a48f8de0cfa600db1494dca79ea344a688fef8f5db5adde 248B / 248B 0.2s done
+#6 sha256:0a69011ed158588d2bf9488e89d3d989cc15d52fd68278803ba5dc62d6497a9a 0B / 1.29MB 0.3s
+#6 sha256:3b257888febeb496f2539820ae69d5eb2e09f90322d9aba63200a05876f73593 0B / 11.92MB 0.2s
+#6 sha256:0a69011ed158588d2bf9488e89d3d989cc15d52fd68278803ba5dc62d6497a9a 1.05MB / 1.29MB 0.8s
+#6 sha256:3b257888febeb496f2539820ae69d5eb2e09f90322d9aba63200a05876f73593 3.15MB / 11.92MB 0.6s
+#6 sha256:3b257888febeb496f2539820ae69d5eb2e09f90322d9aba63200a05876f73593 4.19MB / 11.92MB 0.8s
+#6 sha256:3b257888febeb496f2539820ae69d5eb2e09f90322d9aba63200a05876f73593 11.92MB / 11.92MB 1.0s done
+#6 sha256:0a69011ed158588d2bf9488e89d3d989cc15d52fd68278803ba5dc62d6497a9a 1.29MB / 1.29MB 1.3s done
+#6 extracting sha256:0a69011ed158588d2bf9488e89d3d989cc15d52fd68278803ba5dc62d6497a9a
+#6 extracting sha256:0a69011ed158588d2bf9488e89d3d989cc15d52fd68278803ba5dc62d6497a9a 0.1s done
+#6 extracting sha256:3b257888febeb496f2539820ae69d5eb2e09f90322d9aba63200a05876f73593
+#6 extracting sha256:3b257888febeb496f2539820ae69d5eb2e09f90322d9aba63200a05876f73593 0.8s done
+#6 extracting sha256:c088b11f575c53e71a48f8de0cfa600db1494dca79ea344a688fef8f5db5adde 0.0s done
+#6 DONE 2.3s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 resolve gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114 0.0s done
+#7 sha256:21f974b59cb83aa90c4a0949771be0dc591ab8909ff820f200fc57b40051ba79 889B / 889B 0.9s done
+#7 sha256:345d82d2f3e7ba974d1732e5a2f5b3678050ea9282fd58dfd999b320378aaa0e 190B / 190B 0.7s done
+#7 sha256:cdd92a3f249a8e1420d9897fbb2ed380f7791593961e58a47500793bfc46b9ae 4.49kB / 4.49kB 0.7s done
+#7 sha256:633f76c944150adc2f11a1a419da34f89fb1d6a2d1d4779088af1c717b3ee312 0B / 2.81MB 1.5s
+#7 sha256:d7fedf47a718b9c97a732d2a672b7cbd78f228f97f2a2bc7bf5eb808efd4e474 0B / 2.64MB 0.8s
+#7 sha256:7102ad36cb243d5baf44e1867f10f7ed34245ecaa9db15853bb18e035bcfe36b 0B / 1.23MB 0.8s
+#7 sha256:82a374cec66208faffdeab1ab94159c0b5e937040f3088307d4325d3127ae155 0B / 26.58kB 0.6s
+#7 ...
+
+#8 [deps 2/4] WORKDIR /build
+#8 DONE 0.1s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 ...
+
+#9 [deps 3/4] COPY requirements.txt .
+#9 DONE 0.0s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 sha256:633f76c944150adc2f11a1a419da34f89fb1d6a2d1d4779088af1c717b3ee312 1.05MB / 2.81MB 2.0s
+#7 sha256:82a374cec66208faffdeab1ab94159c0b5e937040f3088307d4325d3127ae155 26.58kB / 26.58kB 1.5s done
+#7 sha256:633f76c944150adc2f11a1a419da34f89fb1d6a2d1d4779088af1c717b3ee312 2.10MB / 2.81MB 2.4s
+#7 sha256:3214acf345c0cc6bbdb56b698a41ccdefc624a09d6beb0d38b5de0b2303ecaf4 0B / 123B 0.2s
+#7 sha256:633f76c944150adc2f11a1a419da34f89fb1d6a2d1d4779088af1c717b3ee312 2.81MB / 2.81MB 2.5s done
+#7 sha256:3214acf345c0cc6bbdb56b698a41ccdefc624a09d6beb0d38b5de0b2303ecaf4 123B / 123B 0.3s done
+#7 sha256:dd8f7147061268599a07c92b897e3b0af2b7d9afb3f5130432f0a00bba12edbb 0B / 95.97kB 0.2s
+#7 sha256:e01111d62b573996d2726e13c154d94c47f4d14aebaad0d2aa73564a196c8e6f 0B / 206.10kB 0.2s
+#7 sha256:7102ad36cb243d5baf44e1867f10f7ed34245ecaa9db15853bb18e035bcfe36b 1.23MB / 1.23MB 2.4s done
+#7 sha256:26cd05a2ae7538288ab89786af95a67cc821627d3bb65dc1b816b4be9d671199 0B / 46.55kB 0.2s
+#7 sha256:dd8f7147061268599a07c92b897e3b0af2b7d9afb3f5130432f0a00bba12edbb 95.97kB / 95.97kB 0.9s done
+#7 sha256:6ff93585a078443d6e50dbc2d6892095765225f0d4361c0c244673148d378835 0B / 38.16kB 0.2s
+#7 sha256:e01111d62b573996d2726e13c154d94c47f4d14aebaad0d2aa73564a196c8e6f 206.10kB / 206.10kB 1.1s done
+#7 sha256:26cd05a2ae7538288ab89786af95a67cc821627d3bb65dc1b816b4be9d671199 46.55kB / 46.55kB 0.8s done
+#7 sha256:62fe13eb56c86270e7a70dd18b2288778f773a16bdef27a653175113f64a9e84 0B / 427.04kB 0.2s
+#7 sha256:d7fedf47a718b9c97a732d2a672b7cbd78f228f97f2a2bc7bf5eb808efd4e474 1.05MB / 2.64MB 3.3s
+#7 sha256:6ff93585a078443d6e50dbc2d6892095765225f0d4361c0c244673148d378835 38.16kB / 38.16kB 0.6s done
+#7 sha256:ddb8a30322228cf45462c56f5d3d925d30c63ca203afb4cf6264243f30ee24e0 0B / 9.89kB 0.2s
+#7 sha256:6d54d3a481e44d1d54c6ca5e5a681b2510bdb6b7c36b036d7f21c1de846a6722 0B / 98.73kB 0.2s
+#7 sha256:ddb8a30322228cf45462c56f5d3d925d30c63ca203afb4cf6264243f30ee24e0 9.89kB / 9.89kB 0.3s done
+#7 sha256:281dc15c85b8ad7c055fcbe267d7d9253b02ca08bd5fe208c06ef8d8ce19a809 0B / 165.13kB 0.2s
+#7 sha256:d7fedf47a718b9c97a732d2a672b7cbd78f228f97f2a2bc7bf5eb808efd4e474 2.10MB / 2.64MB 4.1s
+#7 sha256:62fe13eb56c86270e7a70dd18b2288778f773a16bdef27a653175113f64a9e84 427.04kB / 427.04kB 1.1s done
+#7 sha256:6d54d3a481e44d1d54c6ca5e5a681b2510bdb6b7c36b036d7f21c1de846a6722 98.73kB / 98.73kB 0.8s done
+#7 sha256:b0e9e0dabe775d2e623a374c789555bc7570ea445025038f6f0c4df4fc8d6e30 0B / 837.89kB 0.2s
+#7 sha256:129b9479d271ccf8432ec4a797b2f9911c272dd6518eb25b51d8739665b6f964 0B / 101.89kB 0.2s
+#7 sha256:92c9dfde1fdaf069d56d2c4b7661f8fb4df573e2c09cb6e10bcfb161627f6b02 0B / 26.26kB 0.2s
+#7 sha256:208bf18bfcdc726b93ead2fc48fe5c02345604d3f4654a96b9d809618f0f5025 0B / 95.97kB 0.2s
+#7 sha256:129b9479d271ccf8432ec4a797b2f9911c272dd6518eb25b51d8739665b6f964 101.89kB / 101.89kB 0.9s done
+#7 sha256:92c9dfde1fdaf069d56d2c4b7661f8fb4df573e2c09cb6e10bcfb161627f6b02 26.26kB / 26.26kB 0.8s done
+#7 sha256:057280cdd6f408048417d4d17ff672bb37bcf6de4969fb50f12fd42a8269d51c 0B / 374.19kB 0.2s
+#7 sha256:b0e9e0dabe775d2e623a374c789555bc7570ea445025038f6f0c4df4fc8d6e30 837.89kB / 837.89kB 1.2s done
+#7 sha256:208bf18bfcdc726b93ead2fc48fe5c02345604d3f4654a96b9d809618f0f5025 95.97kB / 95.97kB 0.8s done
+#7 sha256:72de13441b4ec5bc35736b5d885e4f25fceae5f24f34b9a6ec7a255b74edb73e 0B / 165.04kB 0.2s
+#7 sha256:74eb32e2067b5ac3db95d8ca712eda9971c72bf249715fefbb43171d1ff2466d 0B / 41.20kB 0.2s
+#7 sha256:5d37401fbe31e0ada67eea3a8f973a8b9ac278a056ae8fa496b487e8b20f06db 0B / 1.03MB 0.2s
+#7 sha256:057280cdd6f408048417d4d17ff672bb37bcf6de4969fb50f12fd42a8269d51c 374.19kB / 374.19kB 0.9s done
+#7 sha256:72de13441b4ec5bc35736b5d885e4f25fceae5f24f34b9a6ec7a255b74edb73e 165.04kB / 165.04kB 0.8s done
+#7 sha256:74eb32e2067b5ac3db95d8ca712eda9971c72bf249715fefbb43171d1ff2466d 41.20kB / 41.20kB 0.6s done
+#7 sha256:51ee0c14c60668541818e38349258f3aa25698175b6c9d874570959435100312 0B / 319.71kB 0.2s
+#7 sha256:6263361de83b4edb838f5da7fbb0787e0d458a19e21cc67ca1fe684c5206ad02 0B / 192.87kB 0.2s
+#7 sha256:bfbbbff6135e75405b14917fae417b32e0fea5b9fcc1d9c180613dc41e7005bd 0B / 858.26kB 0.2s
+#7 sha256:5d37401fbe31e0ada67eea3a8f973a8b9ac278a056ae8fa496b487e8b20f06db 1.03MB / 1.03MB 1.6s done
+#7 sha256:51ee0c14c60668541818e38349258f3aa25698175b6c9d874570959435100312 319.71kB / 319.71kB 1.0s done
+#7 sha256:6263361de83b4edb838f5da7fbb0787e0d458a19e21cc67ca1fe684c5206ad02 192.87kB / 192.87kB 1.1s done
+#7 sha256:eb67871efa33e87704117238d677edbb342661f9c8015b2d557665572460aa14 0B / 41.97kB 0.2s
+#7 sha256:1a4be5562d92d659f95e0b44b245ea5208bf5317481b9a351b07fad7fe5265ec 0B / 51.53kB 0.2s
+#7 sha256:bfbbbff6135e75405b14917fae417b32e0fea5b9fcc1d9c180613dc41e7005bd 858.26kB / 858.26kB 1.2s done
+#7 sha256:8224d91da70b7992430d3b04040ea38ecdef4a7b719bee38397c89aaa886e198 0B / 84.21kB 0.2s
+#7 sha256:7cc70dfd88cf2327bb827123c9156f7cb95de95b2f98f3a7a931296aacec5786 0B / 901.29kB 0.2s
+#7 sha256:eb67871efa33e87704117238d677edbb342661f9c8015b2d557665572460aa14 41.97kB / 41.97kB 0.7s done
+#7 sha256:1a4be5562d92d659f95e0b44b245ea5208bf5317481b9a351b07fad7fe5265ec 51.53kB / 51.53kB 0.6s done
+#7 sha256:dd0d9bfd3bee080ad25a464362ec4f37ec5ca625695a4d7179fe69d207dc068d 0B / 158.45kB 0.2s
+#7 sha256:7c99b5774dc0ec8700e207cadc616517b6e3b95913855c7a4d06ff36563bd5b3 0B / 373.05kB 0.2s
+#7 sha256:8224d91da70b7992430d3b04040ea38ecdef4a7b719bee38397c89aaa886e198 84.21kB / 84.21kB 1.0s done
+#7 sha256:7cc70dfd88cf2327bb827123c9156f7cb95de95b2f98f3a7a931296aacec5786 901.29kB / 901.29kB 1.1s done
+#7 sha256:00918fc7517485eb1b11624634e4263b03fdb8468079f693d88a883e321eb631 0B / 3.09MB 0.2s
+#7 sha256:2bbca3501723600c3ece1ece8f9cda2ba3247c78d36e247516a41915d07084c0 0B / 5.08MB 0.2s
+#7 sha256:dd0d9bfd3bee080ad25a464362ec4f37ec5ca625695a4d7179fe69d207dc068d 158.45kB / 158.45kB 0.9s done
+#7 ...
+
+#10 [deps 4/4] RUN pip install --no-cache-dir --target /deps -r requirements.txt
+#10 3.196 Collecting flask==3.1.2 (from -r requirements.txt (line 1))
+#10 3.485   Downloading flask-3.1.2-py3-none-any.whl.metadata (3.2 kB)
+#10 3.823 Collecting psycopg2-binary==2.9.10 (from -r requirements.txt (line 2))
+#10 3.867   Downloading psycopg2_binary-2.9.10-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#10 3.948 Collecting gunicorn==26.2.0 (from -r requirements.txt (line 3))
+#10 3.991   Downloading gunicorn-26.2.0-py3-none-any.whl.metadata (5.5 kB)
+#10 4.067 Collecting blinker>=1.9.0 (from flask==3.1.2->-r requirements.txt (line 1))
+#10 4.120   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+#10 4.208 Collecting click>=8.1.3 (from flask==3.1.2->-r requirements.txt (line 1))
+#10 4.247   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#10 4.304 Collecting itsdangerous>=2.2.0 (from flask==3.1.2->-r requirements.txt (line 1))
+#10 4.354   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#10 4.429 Collecting jinja2>=3.1.2 (from flask==3.1.2->-r requirements.txt (line 1))
+#10 4.495   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#10 4.752 Collecting markupsafe>=2.1.1 (from flask==3.1.2->-r requirements.txt (line 1))
+#10 4.802   Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#10 4.897 Collecting werkzeug>=3.1.0 (from flask==3.1.2->-r requirements.txt (line 1))
+#10 4.942   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+#10 5.018 Downloading flask-3.1.2-py3-none-any.whl (103 kB)
+#10 5.109 Downloading psycopg2_binary-2.9.10-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
+#10 5.480    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 11.2 MB/s  0:00:00
+#10 5.567 Downloading gunicorn-26.2.0-py3-none-any.whl (228 kB)
+#10 5.625 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+#10 5.674 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#10 5.729 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#10 5.791 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#10 5.891 Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (23 kB)
+#10 5.943 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+#10 6.209 Installing collected packages: psycopg2-binary, markupsafe, itsdangerous, gunicorn, click, blinker, werkzeug, jinja2, flask
+#10 7.374 
+#10 7.377 Successfully installed blinker-1.9.0 click-8.5.1 flask-3.1.2 gunicorn-26.2.0 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 psycopg2-binary-2.9.10 werkzeug-3.1.9
+#10 7.380 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#10 7.382 
+#10 7.382 [notice] A new release of pip is available: 26.2.2 -> 26.3
+#10 7.382 [notice] To update, run: pip install --upgrade pip
+#10 DONE 7.6s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 sha256:ec1b04bf2eb2122e86781f791b03ea0cf6588694e0f4a88245250224c186cdf0 0B / 142.00kB 0.2s
+#7 sha256:7c99b5774dc0ec8700e207cadc616517b6e3b95913855c7a4d06ff36563bd5b3 373.05kB / 373.05kB 1.2s done
+#7 sha256:c3c9c2f21e6c3293a061cee538a81f4cb29ea224f43d075750ec702b923b77d7 0B / 312B 0.2s
+#7 sha256:c3c9c2f21e6c3293a061cee538a81f4cb29ea224f43d075750ec702b923b77d7 312B / 312B 0.3s done
+#7 sha256:00918fc7517485eb1b11624634e4263b03fdb8468079f693d88a883e321eb631 1.05MB / 3.09MB 1.4s
+#7 sha256:ec1b04bf2eb2122e86781f791b03ea0cf6588694e0f4a88245250224c186cdf0 142.00kB / 142.00kB 0.8s done
+#7 sha256:b839dfae01f66e15c6a8b63520557ed315bdfe036342fa7a0c537259f10d7a9a 0B / 351B 0.2s
+#7 sha256:00918fc7517485eb1b11624634e4263b03fdb8468079f693d88a883e321eb631 2.10MB / 3.09MB 1.5s
+#7 sha256:2bbca3501723600c3ece1ece8f9cda2ba3247c78d36e247516a41915d07084c0 1.05MB / 5.08MB 1.2s
+#7 sha256:dd64bf2dd177757451a98fcdc999a339c35dee5d9872d8f4dc69c8f3c4dd0112 0B / 80B 0.2s
+#7 sha256:00918fc7517485eb1b11624634e4263b03fdb8468079f693d88a883e321eb631 3.09MB / 3.09MB 1.6s done
+#7 sha256:2bbca3501723600c3ece1ece8f9cda2ba3247c78d36e247516a41915d07084c0 5.08MB / 5.08MB 1.4s done
+#7 sha256:dd64bf2dd177757451a98fcdc999a339c35dee5d9872d8f4dc69c8f3c4dd0112 80B / 80B 0.4s done
+#7 sha256:52630fc75a18675c530ed9eba5f55eca09b03e91bd5bc15307918bbc1a7e7296 0B / 162B 0.2s
+#7 sha256:7c12895b777bcaa8ccae0605b4de635b68fc32d60fa08f421dc3818bf55ee212 0B / 188B 0.2s
+#7 sha256:52630fc75a18675c530ed9eba5f55eca09b03e91bd5bc15307918bbc1a7e7296 162B / 162B 0.3s done
+#7 sha256:2780920e5dbfbe103d03a583ed75345306e572ec5a48cb10361f046767d9f29a 0B / 67B 0.2s
+#7 sha256:d6b1b89eccacc15c2420b2776d72c1dae334a00805ed9af54bf2f71e4d536f28 0B / 32.09kB 0.2s
+#7 sha256:7c12895b777bcaa8ccae0605b4de635b68fc32d60fa08f421dc3818bf55ee212 188B / 188B 0.3s done
+#7 sha256:2780920e5dbfbe103d03a583ed75345306e572ec5a48cb10361f046767d9f29a 67B / 67B 0.4s done
+#7 sha256:777e9d0975e474519f4f14ff87e547cbb8f9fff4cfc4f1a147ac81906880e503 0B / 257.71kB 0.2s
+#7 sha256:d6b1b89eccacc15c2420b2776d72c1dae334a00805ed9af54bf2f71e4d536f28 32.09kB / 32.09kB 0.5s done
+#7 sha256:fc4330146a1cc76e06ce6def693f5da42c16e2615be6f49e1ea5b6e249ff8262 0B / 290.16kB 0.2s
+#7 sha256:c172f21841dff4c8cf45cde46589c1c2616cefe7e819965e92e6d3475c428aa0 0B / 12.68kB 0.2s
+#7 sha256:47022ed985f76a5fc9035a24238b283fb1b3e1e27bee9de15b134cdbb39bcfea 0B / 124.56kB 0.2s
+#7 sha256:c172f21841dff4c8cf45cde46589c1c2616cefe7e819965e92e6d3475c428aa0 12.68kB / 12.68kB 0.3s done
+#7 sha256:47022ed985f76a5fc9035a24238b283fb1b3e1e27bee9de15b134cdbb39bcfea 124.56kB / 124.56kB 0.7s done
+#7 sha256:777e9d0975e474519f4f14ff87e547cbb8f9fff4cfc4f1a147ac81906880e503 257.71kB / 257.71kB 1.2s done
+#7 extracting sha256:47022ed985f76a5fc9035a24238b283fb1b3e1e27bee9de15b134cdbb39bcfea 0.0s done
+#7 extracting sha256:c172f21841dff4c8cf45cde46589c1c2616cefe7e819965e92e6d3475c428aa0 0.0s done
+#7 sha256:fc4330146a1cc76e06ce6def693f5da42c16e2615be6f49e1ea5b6e249ff8262 290.16kB / 290.16kB 1.2s done
+#7 extracting sha256:fc4330146a1cc76e06ce6def693f5da42c16e2615be6f49e1ea5b6e249ff8262 0.1s done
+#7 DONE 12.7s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 extracting sha256:777e9d0975e474519f4f14ff87e547cbb8f9fff4cfc4f1a147ac81906880e503
+#7 extracting sha256:777e9d0975e474519f4f14ff87e547cbb8f9fff4cfc4f1a147ac81906880e503 0.2s done
+#7 DONE 12.8s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 extracting sha256:d6b1b89eccacc15c2420b2776d72c1dae334a00805ed9af54bf2f71e4d536f28 0.0s done
+#7 extracting sha256:2780920e5dbfbe103d03a583ed75345306e572ec5a48cb10361f046767d9f29a 0.0s done
+#7 extracting sha256:7c12895b777bcaa8ccae0605b4de635b68fc32d60fa08f421dc3818bf55ee212 done
+#7 extracting sha256:3214acf345c0cc6bbdb56b698a41ccdefc624a09d6beb0d38b5de0b2303ecaf4 0.0s done
+#7 extracting sha256:52630fc75a18675c530ed9eba5f55eca09b03e91bd5bc15307918bbc1a7e7296 0.0s done
+#7 extracting sha256:dd64bf2dd177757451a98fcdc999a339c35dee5d9872d8f4dc69c8f3c4dd0112 done
+#7 extracting sha256:b839dfae01f66e15c6a8b63520557ed315bdfe036342fa7a0c537259f10d7a9a done
+#7 extracting sha256:c3c9c2f21e6c3293a061cee538a81f4cb29ea224f43d075750ec702b923b77d7 done
+#7 extracting sha256:ec1b04bf2eb2122e86781f791b03ea0cf6588694e0f4a88245250224c186cdf0 0.0s done
+#7 extracting sha256:2bbca3501723600c3ece1ece8f9cda2ba3247c78d36e247516a41915d07084c0
+#7 extracting sha256:2bbca3501723600c3ece1ece8f9cda2ba3247c78d36e247516a41915d07084c0 0.3s done
+#7 DONE 13.2s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 extracting sha256:00918fc7517485eb1b11624634e4263b03fdb8468079f693d88a883e321eb631
+#7 extracting sha256:00918fc7517485eb1b11624634e4263b03fdb8468079f693d88a883e321eb631 0.2s done
+#7 DONE 13.4s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 extracting sha256:7c99b5774dc0ec8700e207cadc616517b6e3b95913855c7a4d06ff36563bd5b3 0.0s done
+#7 extracting sha256:208bf18bfcdc726b93ead2fc48fe5c02345604d3f4654a96b9d809618f0f5025 0.0s done
+#7 extracting sha256:dd0d9bfd3bee080ad25a464362ec4f37ec5ca625695a4d7179fe69d207dc068d 0.0s done
+#7 extracting sha256:7cc70dfd88cf2327bb827123c9156f7cb95de95b2f98f3a7a931296aacec5786 0.1s done
+#7 DONE 13.5s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 extracting sha256:8224d91da70b7992430d3b04040ea38ecdef4a7b719bee38397c89aaa886e198 0.0s done
+#7 extracting sha256:1a4be5562d92d659f95e0b44b245ea5208bf5317481b9a351b07fad7fe5265ec 0.0s done
+#7 extracting sha256:eb67871efa33e87704117238d677edbb342661f9c8015b2d557665572460aa14 0.0s done
+#7 extracting sha256:bfbbbff6135e75405b14917fae417b32e0fea5b9fcc1d9c180613dc41e7005bd 0.1s done
+#7 DONE 13.6s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 extracting sha256:6263361de83b4edb838f5da7fbb0787e0d458a19e21cc67ca1fe684c5206ad02 0.0s done
+#7 extracting sha256:51ee0c14c60668541818e38349258f3aa25698175b6c9d874570959435100312 0.0s done
+#7 extracting sha256:5d37401fbe31e0ada67eea3a8f973a8b9ac278a056ae8fa496b487e8b20f06db 0.1s done
+#7 DONE 13.8s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 extracting sha256:208bf18bfcdc726b93ead2fc48fe5c02345604d3f4654a96b9d809618f0f5025 0.0s done
+#7 extracting sha256:74eb32e2067b5ac3db95d8ca712eda9971c72bf249715fefbb43171d1ff2466d 0.0s done
+#7 extracting sha256:72de13441b4ec5bc35736b5d885e4f25fceae5f24f34b9a6ec7a255b74edb73e 0.0s done
+#7 extracting sha256:057280cdd6f408048417d4d17ff672bb37bcf6de4969fb50f12fd42a8269d51c 0.0s done
+#7 extracting sha256:92c9dfde1fdaf069d56d2c4b7661f8fb4df573e2c09cb6e10bcfb161627f6b02 0.0s done
+#7 extracting sha256:129b9479d271ccf8432ec4a797b2f9911c272dd6518eb25b51d8739665b6f964 0.0s done
+#7 DONE 13.9s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 extracting sha256:b0e9e0dabe775d2e623a374c789555bc7570ea445025038f6f0c4df4fc8d6e30 0.1s done
+#7 DONE 14.0s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 extracting sha256:281dc15c85b8ad7c055fcbe267d7d9253b02ca08bd5fe208c06ef8d8ce19a809 0.0s done
+#7 extracting sha256:6d54d3a481e44d1d54c6ca5e5a681b2510bdb6b7c36b036d7f21c1de846a6722 0.0s done
+#7 extracting sha256:ddb8a30322228cf45462c56f5d3d925d30c63ca203afb4cf6264243f30ee24e0 0.0s done
+#7 DONE 14.1s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 extracting sha256:62fe13eb56c86270e7a70dd18b2288778f773a16bdef27a653175113f64a9e84 0.0s done
+#7 extracting sha256:6ff93585a078443d6e50dbc2d6892095765225f0d4361c0c244673148d378835 0.0s done
+#7 extracting sha256:26cd05a2ae7538288ab89786af95a67cc821627d3bb65dc1b816b4be9d671199 0.0s done
+#7 extracting sha256:e01111d62b573996d2726e13c154d94c47f4d14aebaad0d2aa73564a196c8e6f 0.0s done
+#7 DONE 14.2s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 extracting sha256:dd8f7147061268599a07c92b897e3b0af2b7d9afb3f5130432f0a00bba12edbb 0.0s done
+#7 extracting sha256:82a374cec66208faffdeab1ab94159c0b5e937040f3088307d4325d3127ae155 0.0s done
+#7 extracting sha256:7102ad36cb243d5baf44e1867f10f7ed34245ecaa9db15853bb18e035bcfe36b 0.1s done
+#7 DONE 14.4s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 extracting sha256:d7fedf47a718b9c97a732d2a672b7cbd78f228f97f2a2bc7bf5eb808efd4e474
+#7 extracting sha256:d7fedf47a718b9c97a732d2a672b7cbd78f228f97f2a2bc7bf5eb808efd4e474 0.2s done
+#7 DONE 14.6s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 extracting sha256:633f76c944150adc2f11a1a419da34f89fb1d6a2d1d4779088af1c717b3ee312
+#7 extracting sha256:633f76c944150adc2f11a1a419da34f89fb1d6a2d1d4779088af1c717b3ee312 0.2s done
+#7 DONE 14.8s
+
+#7 [stage-1 1/4] FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
+#7 extracting sha256:cdd92a3f249a8e1420d9897fbb2ed380f7791593961e58a47500793bfc46b9ae 0.0s done
+#7 extracting sha256:345d82d2f3e7ba974d1732e5a2f5b3678050ea9282fd58dfd999b320378aaa0e 0.0s done
+#7 extracting sha256:21f974b59cb83aa90c4a0949771be0dc591ab8909ff820f200fc57b40051ba79 0.0s done
+#7 DONE 14.8s
+
+#11 [stage-1 2/4] WORKDIR /app
+#11 DONE 0.1s
+
+#12 [stage-1 3/4] COPY --from=deps /deps /deps
+#12 DONE 0.2s
+
+#13 [stage-1 4/4] COPY app.py .
+#13 DONE 0.0s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 1.9s done
+#14 exporting manifest sha256:20071f78275acb5c429a282e69d379ef596c02e6e557d976bca6d6e21cc66a6d done
+#14 exporting config sha256:ab8ae767ecfdcb168c48163d2592d397b093efe5e50793e9b1bfe692c266656e done
+#14 exporting attestation manifest sha256:a52da480bcf475a68b459904e4352883fde46b2cbfb193b41dadef402d254eb1 done
+#14 exporting manifest list sha256:504cc2e6790ac4c7fc80b45ef7f9b6a153ad7be71c54ff2c4348d027e9ea8599 done
+#14 naming to docker.io/library/breach-checker-backend:distroless done
+#14 unpacking to docker.io/library/breach-checker-backend:distroless
+#14 unpacking to docker.io/library/breach-checker-backend:distroless 0.3s done
+#14 DONE 2.4s
+=== breach-checker-backend:prod ===
+Rozmiar: 211470326 B | USER: appuser | ENTRYPOINT: null
+ Network lab07-distroless-7hooxvfhuk_default Creating 
+ Volume lab07-distroless-7hooxvfhuk_pgdata Creating 
+ Volume lab07-distroless-7hooxvfhuk_pgdata Creating 
+ Network lab07-distroless-7hooxvfhuk_default Creating 
+ Volume lab07-distroless-7hooxvfhuk_pgdata Created 
+ Volume lab07-distroless-7hooxvfhuk_pgdata Created 
+ Network lab07-distroless-7hooxvfhuk_default Created 
+ Network lab07-distroless-7hooxvfhuk_default Created 
+ Container lab07-distroless-7hooxvfhuk-db-1 Creating 
+ Container lab07-distroless-7hooxvfhuk-db-1 Created 
+ Container lab07-distroless-7hooxvfhuk-backend-1 Creating 
+ Container lab07-distroless-7hooxvfhuk-backend-1 Created 
+ Container lab07-distroless-7hooxvfhuk-db-1 Starting 
+ Container lab07-distroless-7hooxvfhuk-db-1 Started 
+ Container lab07-distroless-7hooxvfhuk-db-1 Waiting 
+ Container lab07-distroless-7hooxvfhuk-db-1 Healthy 
+ Container lab07-distroless-7hooxvfhuk-backend-1 Starting 
+ Container lab07-distroless-7hooxvfhuk-backend-1 Started 
+ Container lab07-distroless-7hooxvfhuk-backend-1 Waiting 
+ Container lab07-distroless-7hooxvfhuk-db-1 Waiting 
+ Container lab07-distroless-7hooxvfhuk-db-1 Healthy 
+ Container lab07-distroless-7hooxvfhuk-backend-1 Healthy 
+/usr/local/bin/python 3.12.16 uid= 999
+{"status":"ok"}
+
+docker compose exec -T backend sh
+kod wyjścia: 0
+docker compose exec -T backend id
+uid=999(appuser) gid=999(appuser) groups=999(appuser)
+kod wyjścia: 0
+docker compose exec -T backend ls
+app.py
+requirements.txt
+kod wyjścia: 0
+2026-11-27T12:32:11Z	INFO	[vulndb] Need to update DB
+2026-11-27T12:32:11Z	INFO	[vulndb] Downloading vulnerability DB...
+2026-11-27T12:32:11Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+482.28 KiB / 138.45 MiB [>___________________________________________________________] 0.34% ? p/s ?789.31 KiB / 138.45 MiB [>___________________________________________________________] 0.56% ? p/s ?1.68 MiB / 138.45 MiB [>_____________________________________________________________] 1.22% ? p/s ?4.12 MiB / 138.45 MiB [->_______________________________________________] 2.98% 6.10 MiB p/s ETA 22s6.39 MiB / 138.45 MiB [-->______________________________________________] 4.62% 6.10 MiB p/s ETA 21s7.17 MiB / 138.45 MiB [-->______________________________________________] 5.18% 6.10 MiB p/s ETA 21s10.66 MiB / 138.45 MiB [--->____________________________________________] 7.70% 6.41 MiB p/s ETA 19s13.90 MiB / 138.45 MiB [---->__________________________________________] 10.04% 6.41 MiB p/s ETA 19s16.71 MiB / 138.45 MiB [----->_________________________________________] 12.07% 6.41 MiB p/s ETA 19s19.49 MiB / 138.45 MiB [------>________________________________________] 14.08% 6.94 MiB p/s ETA 17s22.23 MiB / 138.45 MiB [------->_______________________________________] 16.06% 6.94 MiB p/s ETA 16s23.43 MiB / 138.45 MiB [------->_______________________________________] 16.92% 6.94 MiB p/s ETA 16s26.98 MiB / 138.45 MiB [--------->_____________________________________] 19.49% 7.30 MiB p/s ETA 15s30.35 MiB / 138.45 MiB [---------->____________________________________] 21.92% 7.30 MiB p/s ETA 14s33.26 MiB / 138.45 MiB [----------->___________________________________] 24.02% 7.30 MiB p/s ETA 14s36.01 MiB / 138.45 MiB [------------>__________________________________] 26.01% 7.80 MiB p/s ETA 13s39.03 MiB / 138.45 MiB [------------->_________________________________] 28.19% 7.80 MiB p/s ETA 12s41.71 MiB / 138.45 MiB [-------------->________________________________] 30.13% 7.80 MiB p/s ETA 12s45.45 MiB / 138.45 MiB [--------------->_______________________________] 32.83% 8.31 MiB p/s ETA 11s49.83 MiB / 138.45 MiB [---------------->______________________________] 35.99% 8.31 MiB p/s ETA 10s54.40 MiB / 138.45 MiB [------------------>____________________________] 39.30% 8.31 MiB p/s ETA 10s58.59 MiB / 138.45 MiB [-------------------->___________________________] 42.32% 9.19 MiB p/s ETA 8s63.77 MiB / 138.45 MiB [---------------------->_________________________] 46.06% 9.19 MiB p/s ETA 8s69.90 MiB / 138.45 MiB [------------------------>_______________________] 50.49% 9.19 MiB p/s ETA 7s76.65 MiB / 138.45 MiB [-------------------------->____________________] 55.36% 10.54 MiB p/s ETA 5s81.37 MiB / 138.45 MiB [--------------------------->___________________] 58.78% 10.54 MiB p/s ETA 5s83.88 MiB / 138.45 MiB [---------------------------->__________________] 60.59% 10.54 MiB p/s ETA 5s89.58 MiB / 138.45 MiB [------------------------------>________________] 64.70% 11.25 MiB p/s ETA 4s94.47 MiB / 138.45 MiB [-------------------------------->______________] 68.24% 11.25 MiB p/s ETA 3s101.36 MiB / 138.45 MiB [--------------------------------->____________] 73.22% 11.25 MiB p/s ETA 3s107.74 MiB / 138.45 MiB [----------------------------------->__________] 77.82% 12.47 MiB p/s ETA 2s114.27 MiB / 138.45 MiB [------------------------------------->________] 82.54% 12.47 MiB p/s ETA 1s120.46 MiB / 138.45 MiB [---------------------------------------->_____] 87.01% 12.47 MiB p/s ETA 1s124.55 MiB / 138.45 MiB [----------------------------------------->____] 89.97% 13.48 MiB p/s ETA 1s127.77 MiB / 138.45 MiB [------------------------------------------>___] 92.29% 13.48 MiB p/s ETA 0s131.71 MiB / 138.45 MiB [------------------------------------------->__] 95.14% 13.48 MiB p/s ETA 0s136.41 MiB / 138.45 MiB [--------------------------------------------->] 98.53% 13.89 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 13.89 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 13.89 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 13.21 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 13.21 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 13.21 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 12.36 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 12.36 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 12.36 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 11.56 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 11.56 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 11.56 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 10.81 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 10.81 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 10.81 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 10.12 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 10.12 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [-------------------------------------------->] 100.00% 10.12 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [--------------------------------------------->] 100.00% 9.46 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [--------------------------------------------->] 100.00% 9.46 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [--------------------------------------------->] 100.00% 9.46 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [--------------------------------------------->] 100.00% 8.85 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [--------------------------------------------->] 100.00% 8.85 MiB p/s ETA 0s138.45 MiB / 138.45 MiB [------------------------------------------------] 100.00% 11.77 MiB p/s 12s2026-11-27T12:32:24Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
+2026-11-27T12:32:24Z	INFO	[vuln] Vulnerability scanning is enabled
+2026-11-27T12:32:25Z	INFO	[python] Licenses acquired from one or more METADATA files may be subject to additional terms. Use `--debug` flag to see all affected packages.
+2026-11-27T12:32:26Z	INFO	Detected OS	family="debian" version="13.8"
+2026-11-27T12:32:26Z	INFO	[debian] Detecting vulnerabilities...	os_version="13" pkg_num=87
+2026-11-27T12:32:26Z	INFO	Number of language-specific files	num=1
+2026-11-27T12:32:26Z	INFO	[python-pkg] Detecting vulnerabilities...
+2026-11-27T12:32:26Z	WARN	Using severities from other vendors for some vulnerabilities. Read https://trivy.dev/docs/v0.76/guide/scanner/vulnerability#severity-selection for details.
+
+Report Summary
+
+┌──────────────────────────────────────────────────────────────────────────────────┬────────────┬─────────────────┐
+│                                      Target                                      │    Type    │ Vulnerabilities │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ breach-checker-backend:prod (debian 13.8)                                        │   debian   │       54        │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ usr/local/lib/python3.12/site-packages/blinker-1.9.0.dist-info/METADATA          │ python-pkg │        0        │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ usr/local/lib/python3.12/site-packages/click-8.5.1.dist-info/METADATA            │ python-pkg │        0        │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ usr/local/lib/python3.12/site-packages/flask-3.1.2.dist-info/METADATA            │ python-pkg │        0        │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ usr/local/lib/python3.12/site-packages/gunicorn-26.2.0.dist-info/METADATA        │ python-pkg │        0        │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ usr/local/lib/python3.12/site-packages/itsdangerous-2.2.0.dist-info/METADATA     │ python-pkg │        0        │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ usr/local/lib/python3.12/site-packages/jinja2-3.1.6.dist-info/METADATA           │ python-pkg │        0        │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ usr/local/lib/python3.12/site-packages/markupsafe-3.0.4.dist-info/METADATA       │ python-pkg │        0        │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ usr/local/lib/python3.12/site-packages/pip-25.0.1.dist-info/METADATA             │ python-pkg │        0        │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ usr/local/lib/python3.12/site-packages/psycopg2_binary-2.9.10.dist-info/METADATA │ python-pkg │        0        │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ usr/local/lib/python3.12/site-packages/werkzeug-3.1.9.dist-info/METADATA         │ python-pkg │        0        │
+└──────────────────────────────────────────────────────────────────────────────────┴────────────┴─────────────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+breach-checker-backend:prod (debian 13.8)
+=========================================
+Total: 54 (HIGH: 54, CRITICAL: 0)
+
+┌─────────────────────────┬─────────────────┬──────────┬──────────────┬───────────────────────────────────┬──────────────────────┬──────────────────────────────────────────────────────────────┐
+│         Library         │  Vulnerability  │ Severity │    Status    │         Installed Version         │    Fixed Version     │                            Title                             │
+├─────────────────────────┼─────────────────┼──────────┼──────────────┼───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ bsdutils                │ CVE-2026-76642  │ HIGH     │ affected     │ 1:2.41.5-0+deb13u1                │                      │ util-linux: util-linux: failed external mount helper still   │
+│                         │                 │          │              │                                   │                      │ runs privileged X-mount post-hooks                           │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-76642                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78408  │          │              │                                   │                      │ util-linux: util-linux: nsenter --join-cgroup leaks root     │
+│                         │                 │          │              │                                   │                      │ cgroup migration authority                                   │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78408                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78409  │          │              │                                   │                      │ util-linux: util-linux: X-mount.subdir detached-tree         │
+│                         │                 │          │              │                                   │                      │ resolution can escape via intermediate symlinks              │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78409                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78410  │          │              │                                   │                      │ util-linux: util-linux: restricted bind mounts do not pin    │
+│                         │                 │          │              │                                   │                      │ the source, allowing X-mount.owner/group/mode...             │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78410                   │
+├─────────────────────────┼─────────────────┤          │              ├───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libacl1                 │ CVE-2026-54369  │          │              │ 2.3.2-2+b1                        │                      │ acl: Symlink traversal privilege escalation via libacl       │
+│                         │                 │          │              │                                   │                      │ functions                                                    │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-54369                   │
+├─────────────────────────┼─────────────────┤          │              ├───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libblkid1               │ CVE-2026-76642  │          │              │ 2.41.5-0+deb13u1                  │                      │ util-linux: util-linux: failed external mount helper still   │
+│                         │                 │          │              │                                   │                      │ runs privileged X-mount post-hooks                           │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-76642                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78408  │          │              │                                   │                      │ util-linux: util-linux: nsenter --join-cgroup leaks root     │
+│                         │                 │          │              │                                   │                      │ cgroup migration authority                                   │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78408                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78409  │          │              │                                   │                      │ util-linux: util-linux: X-mount.subdir detached-tree         │
+│                         │                 │          │              │                                   │                      │ resolution can escape via intermediate symlinks              │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78409                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78410  │          │              │                                   │                      │ util-linux: util-linux: restricted bind mounts do not pin    │
+│                         │                 │          │              │                                   │                      │ the source, allowing X-mount.owner/group/mode...             │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78410                   │
+├─────────────────────────┼─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ liblastlog2-2           │ CVE-2026-76642  │          │              │                                   │                      │ util-linux: util-linux: failed external mount helper still   │
+│                         │                 │          │              │                                   │                      │ runs privileged X-mount post-hooks                           │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-76642                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78408  │          │              │                                   │                      │ util-linux: util-linux: nsenter --join-cgroup leaks root     │
+│                         │                 │          │              │                                   │                      │ cgroup migration authority                                   │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78408                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78409  │          │              │                                   │                      │ util-linux: util-linux: X-mount.subdir detached-tree         │
+│                         │                 │          │              │                                   │                      │ resolution can escape via intermediate symlinks              │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78409                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78410  │          │              │                                   │                      │ util-linux: util-linux: restricted bind mounts do not pin    │
+│                         │                 │          │              │                                   │                      │ the source, allowing X-mount.owner/group/mode...             │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78410                   │
+├─────────────────────────┼─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libmount1               │ CVE-2026-76642  │          │              │                                   │                      │ util-linux: util-linux: failed external mount helper still   │
+│                         │                 │          │              │                                   │                      │ runs privileged X-mount post-hooks                           │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-76642                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78408  │          │              │                                   │                      │ util-linux: util-linux: nsenter --join-cgroup leaks root     │
+│                         │                 │          │              │                                   │                      │ cgroup migration authority                                   │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78408                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78409  │          │              │                                   │                      │ util-linux: util-linux: X-mount.subdir detached-tree         │
+│                         │                 │          │              │                                   │                      │ resolution can escape via intermediate symlinks              │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78409                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78410  │          │              │                                   │                      │ util-linux: util-linux: restricted bind mounts do not pin    │
+│                         │                 │          │              │                                   │                      │ the source, allowing X-mount.owner/group/mode...             │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78410                   │
+├─────────────────────────┼─────────────────┤          │              ├───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libncursesw6            │ CVE-2025-69720  │          │              │ 6.5+20250216-2                    │                      │ ncurses: ncurses: Buffer overflow vulnerability may lead to  │
+│                         │                 │          │              │                                   │                      │ arbitrary code execution.                                    │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2025-69720                   │
+├─────────────────────────┼─────────────────┤          │              ├───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libsmartcols1           │ CVE-2026-76642  │          │              │ 2.41.5-0+deb13u1                  │                      │ util-linux: util-linux: failed external mount helper still   │
+│                         │                 │          │              │                                   │                      │ runs privileged X-mount post-hooks                           │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-76642                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78408  │          │              │                                   │                      │ util-linux: util-linux: nsenter --join-cgroup leaks root     │
+│                         │                 │          │              │                                   │                      │ cgroup migration authority                                   │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78408                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78409  │          │              │                                   │                      │ util-linux: util-linux: X-mount.subdir detached-tree         │
+│                         │                 │          │              │                                   │                      │ resolution can escape via intermediate symlinks              │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78409                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78410  │          │              │                                   │                      │ util-linux: util-linux: restricted bind mounts do not pin    │
+│                         │                 │          │              │                                   │                      │ the source, allowing X-mount.owner/group/mode...             │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78410                   │
+├─────────────────────────┼─────────────────┤          │              ├───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libsqlite3-0            │ CVE-2026-119373 │          │              │ 3.46.1-7+deb13u2                  │                      │ sqlite: sqlite: Denial of service via heap-based buffer      │
+│                         │                 │          │              │                                   │                      │ overflow in FTS5                                             │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-119373                  │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-119374 │          │              │                                   │                      │ sqlite: sqlite: Arbitrary code execution via corrupted FTS5  │
+│                         │                 │          │              │                                   │                      │ index                                                        │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-119374                  │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-119379 │          │              │                                   │                      │ sqlite: sqlite: Arbitrary code execution via crafted session │
+│                         │                 │          │              │                                   │                      │ changesets                                                   │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-119379                  │
+├─────────────────────────┼─────────────────┤          │              ├───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libssl3t64              │ CVE-2026-107494 │          │              │ 3.5.9-1~deb13u1                   │                      │ openssl: OpenSSL: Denial of Service via unbounded QUIC frame │
+│                         │                 │          │              │                                   │                      │ queueing                                                     │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-107494                  │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-124709 │          │              │                                   │                      │ openssl: openssl: Denial of Service via memory leak in QUIC  │
+│                         │                 │          │              │                                   │                      │ stream handling...                                           │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-124709                  │
+├─────────────────────────┼─────────────────┤          │              ├───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libsystemd0             │ CVE-2026-16742  │          │              │ 257.13-1~deb13u1                  │                      │ systemd: systemd-homed: Local privilege escalation via       │
+│                         │                 │          │              │                                   │                      │ missing home-record signature verification                   │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-16742                   │
+├─────────────────────────┼─────────────────┤          │              ├───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libtinfo6               │ CVE-2025-69720  │          │              │ 6.5+20250216-2                    │                      │ ncurses: ncurses: Buffer overflow vulnerability may lead to  │
+│                         │                 │          │              │                                   │                      │ arbitrary code execution.                                    │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2025-69720                   │
+├─────────────────────────┼─────────────────┤          │              ├───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libudev1                │ CVE-2026-16742  │          │              │ 257.13-1~deb13u1                  │                      │ systemd: systemd-homed: Local privilege escalation via       │
+│                         │                 │          │              │                                   │                      │ missing home-record signature verification                   │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-16742                   │
+├─────────────────────────┼─────────────────┤          │              ├───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libuuid1                │ CVE-2026-76642  │          │              │ 2.41.5-0+deb13u1                  │                      │ util-linux: util-linux: failed external mount helper still   │
+│                         │                 │          │              │                                   │                      │ runs privileged X-mount post-hooks                           │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-76642                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78408  │          │              │                                   │                      │ util-linux: util-linux: nsenter --join-cgroup leaks root     │
+│                         │                 │          │              │                                   │                      │ cgroup migration authority                                   │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78408                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78409  │          │              │                                   │                      │ util-linux: util-linux: X-mount.subdir detached-tree         │
+│                         │                 │          │              │                                   │                      │ resolution can escape via intermediate symlinks              │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78409                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78410  │          │              │                                   │                      │ util-linux: util-linux: restricted bind mounts do not pin    │
+│                         │                 │          │              │                                   │                      │ the source, allowing X-mount.owner/group/mode...             │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78410                   │
+├─────────────────────────┼─────────────────┤          ├──────────────┼───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ libzstd1                │ CVE-2026-124851 │          │ fixed        │ 1.5.7+dfsg-1                      │ 1.5.7+dfsg-1+deb13u1 │ zstd: Zstandard Information Disclosure via Uninitialized     │
+│                         │                 │          │              │                                   │                      │ Buffer                                                       │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-124851                  │
+├─────────────────────────┼─────────────────┤          ├──────────────┼───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ login                   │ CVE-2026-76642  │          │ affected     │ 1:4.16.0-2+really2.41.5-0+deb13u1 │                      │ util-linux: util-linux: failed external mount helper still   │
+│                         │                 │          │              │                                   │                      │ runs privileged X-mount post-hooks                           │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-76642                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78408  │          │              │                                   │                      │ util-linux: util-linux: nsenter --join-cgroup leaks root     │
+│                         │                 │          │              │                                   │                      │ cgroup migration authority                                   │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78408                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78409  │          │              │                                   │                      │ util-linux: util-linux: X-mount.subdir detached-tree         │
+│                         │                 │          │              │                                   │                      │ resolution can escape via intermediate symlinks              │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78409                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78410  │          │              │                                   │                      │ util-linux: util-linux: restricted bind mounts do not pin    │
+│                         │                 │          │              │                                   │                      │ the source, allowing X-mount.owner/group/mode...             │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78410                   │
+├─────────────────────────┼─────────────────┤          │              ├───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ mount                   │ CVE-2026-76642  │          │              │ 2.41.5-0+deb13u1                  │                      │ util-linux: util-linux: failed external mount helper still   │
+│                         │                 │          │              │                                   │                      │ runs privileged X-mount post-hooks                           │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-76642                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78408  │          │              │                                   │                      │ util-linux: util-linux: nsenter --join-cgroup leaks root     │
+│                         │                 │          │              │                                   │                      │ cgroup migration authority                                   │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78408                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78409  │          │              │                                   │                      │ util-linux: util-linux: X-mount.subdir detached-tree         │
+│                         │                 │          │              │                                   │                      │ resolution can escape via intermediate symlinks              │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78409                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78410  │          │              │                                   │                      │ util-linux: util-linux: restricted bind mounts do not pin    │
+│                         │                 │          │              │                                   │                      │ the source, allowing X-mount.owner/group/mode...             │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78410                   │
+├─────────────────────────┼─────────────────┤          │              ├───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ ncurses-base            │ CVE-2025-69720  │          │              │ 6.5+20250216-2                    │                      │ ncurses: ncurses: Buffer overflow vulnerability may lead to  │
+│                         │                 │          │              │                                   │                      │ arbitrary code execution.                                    │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2025-69720                   │
+├─────────────────────────┤                 │          │              │                                   ├──────────────────────┤                                                              │
+│ ncurses-bin             │                 │          │              │                                   │                      │                                                              │
+│                         │                 │          │              │                                   │                      │                                                              │
+│                         │                 │          │              │                                   │                      │                                                              │
+├─────────────────────────┼─────────────────┤          │              ├───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ openssl                 │ CVE-2026-107494 │          │              │ 3.5.9-1~deb13u1                   │                      │ openssl: OpenSSL: Denial of Service via unbounded QUIC frame │
+│                         │                 │          │              │                                   │                      │ queueing                                                     │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-107494                  │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-124709 │          │              │                                   │                      │ openssl: openssl: Denial of Service via memory leak in QUIC  │
+│                         │                 │          │              │                                   │                      │ stream handling...                                           │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-124709                  │
+├─────────────────────────┼─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ openssl-provider-legacy │ CVE-2026-107494 │          │              │                                   │                      │ openssl: OpenSSL: Denial of Service via unbounded QUIC frame │
+│                         │                 │          │              │                                   │                      │ queueing                                                     │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-107494                  │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-124709 │          │              │                                   │                      │ openssl: openssl: Denial of Service via memory leak in QUIC  │
+│                         │                 │          │              │                                   │                      │ stream handling...                                           │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-124709                  │
+├─────────────────────────┼─────────────────┤          ├──────────────┼───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ perl-base               │ CVE-2026-9538   │          │ fix_deferred │ 5.40.1-6+deb13u1                  │                      │ perl-Archive-Tar: perl-Archive-Tar: Denial of Service via    │
+│                         │                 │          │              │                                   │                      │ crafted tar header with large entry...                       │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-9538                    │
+├─────────────────────────┼─────────────────┤          ├──────────────┼───────────────────────────────────┼──────────────────────┼──────────────────────────────────────────────────────────────┤
+│ util-linux              │ CVE-2026-76642  │          │ affected     │ 2.41.5-0+deb13u1                  │                      │ util-linux: util-linux: failed external mount helper still   │
+│                         │                 │          │              │                                   │                      │ runs privileged X-mount post-hooks                           │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-76642                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78408  │          │              │                                   │                      │ util-linux: util-linux: nsenter --join-cgroup leaks root     │
+│                         │                 │          │              │                                   │                      │ cgroup migration authority                                   │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78408                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78409  │          │              │                                   │                      │ util-linux: util-linux: X-mount.subdir detached-tree         │
+│                         │                 │          │              │                                   │                      │ resolution can escape via intermediate symlinks              │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78409                   │
+│                         ├─────────────────┤          │              │                                   ├──────────────────────┼──────────────────────────────────────────────────────────────┤
+│                         │ CVE-2026-78410  │          │              │                                   │                      │ util-linux: util-linux: restricted bind mounts do not pin    │
+│                         │                 │          │              │                                   │                      │ the source, allowing X-mount.owner/group/mode...             │
+│                         │                 │          │              │                                   │                      │ https://avd.aquasec.com/nvd/cve-2026-78410                   │
+└─────────────────────────┴─────────────────┴──────────┴──────────────┴───────────────────────────────────┴──────────────────────┴──────────────────────────────────────────────────────────────┘
+
+📣 [34mNotices:[0m
+  - Version 0.76.2 of Trivy is now available, current version is 0.76.0
+
+To suppress version checks, run Trivy scans with the --skip-version-check flag
+
+=== breach-checker-backend:distroless ===
+Rozmiar: 111681597 B | USER: 65532 | ENTRYPOINT: ["/usr/bin/python3.13"]
+ Container lab07-distroless-7hooxvfhuk-db-1 Running 
+ Container lab07-distroless-7hooxvfhuk-backend-1 Recreate 
+ Container lab07-distroless-7hooxvfhuk-backend-1 Recreated 
+ Container lab07-distroless-7hooxvfhuk-db-1 Waiting 
+ Container lab07-distroless-7hooxvfhuk-db-1 Healthy 
+ Container lab07-distroless-7hooxvfhuk-backend-1 Starting 
+ Container lab07-distroless-7hooxvfhuk-backend-1 Started 
+ Container lab07-distroless-7hooxvfhuk-backend-1 Waiting 
+ Container lab07-distroless-7hooxvfhuk-db-1 Waiting 
+ Container lab07-distroless-7hooxvfhuk-db-1 Healthy 
+ Container lab07-distroless-7hooxvfhuk-backend-1 Healthy 
+/usr/bin/python3 3.13.5 uid= 65532
+{"status":"ok"}
+
+docker compose exec -T backend sh
+OCI runtime exec failed: exec failed: unable to start container process: exec: "sh": executable file not found in $PATH
+kod wyjścia: 127
+docker compose exec -T backend id
+OCI runtime exec failed: exec failed: unable to start container process: exec: "id": executable file not found in $PATH
+kod wyjścia: 127
+docker compose exec -T backend ls
+OCI runtime exec failed: exec failed: unable to start container process: exec: "ls": executable file not found in $PATH
+kod wyjścia: 127
+2026-11-27T12:32:37Z	INFO	[vuln] Vulnerability scanning is enabled
+2026-11-27T12:32:39Z	INFO	[python] Licenses acquired from one or more METADATA files may be subject to additional terms. Use `--debug` flag to see all affected packages.
+2026-11-27T12:32:39Z	INFO	Detected OS	family="debian" version="13.8"
+2026-11-27T12:32:39Z	INFO	[debian] Detecting vulnerabilities...	os_version="13" pkg_num=38
+2026-11-27T12:32:39Z	INFO	Number of language-specific files	num=1
+2026-11-27T12:32:39Z	INFO	[python-pkg] Detecting vulnerabilities...
+2026-11-27T12:32:39Z	WARN	Using severities from other vendors for some vulnerabilities. Read https://trivy.dev/docs/v0.76/guide/scanner/vulnerability#severity-selection for details.
+
+Report Summary
+
+┌─────────────────────────────────────────────────┬────────────┬─────────────────┐
+│                     Target                      │    Type    │ Vulnerabilities │
+├─────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ breach-checker-backend:distroless (debian 13.8) │   debian   │       35        │
+├─────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ deps/blinker-1.9.0.dist-info/METADATA           │ python-pkg │        0        │
+├─────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ deps/click-8.5.1.dist-info/METADATA             │ python-pkg │        0        │
+├─────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ deps/flask-3.1.2.dist-info/METADATA             │ python-pkg │        0        │
+├─────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ deps/gunicorn-26.2.0.dist-info/METADATA         │ python-pkg │        0        │
+├─────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ deps/itsdangerous-2.2.0.dist-info/METADATA      │ python-pkg │        0        │
+├─────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ deps/jinja2-3.1.6.dist-info/METADATA            │ python-pkg │        0        │
+├─────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ deps/markupsafe-3.0.4.dist-info/METADATA        │ python-pkg │        0        │
+├─────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ deps/psycopg2_binary-2.9.10.dist-info/METADATA  │ python-pkg │        0        │
+├─────────────────────────────────────────────────┼────────────┼─────────────────┤
+│ deps/werkzeug-3.1.9.dist-info/METADATA          │ python-pkg │        0        │
+└─────────────────────────────────────────────────┴────────────┴─────────────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+breach-checker-backend:distroless (debian 13.8)
+===============================================
+Total: 35 (HIGH: 35, CRITICAL: 0)
+
+┌───────────────────────┬─────────────────┬──────────┬──────────┬───────────────────┬───────────────┬──────────────────────────────────────────────────────────────┐
+│        Library        │  Vulnerability  │ Severity │  Status  │ Installed Version │ Fixed Version │                            Title                             │
+├───────────────────────┼─────────────────┼──────────┼──────────┼───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ libexpat1             │ CVE-2026-113351 │ HIGH     │ affected │ 2.9.0-1~deb13u1   │               │ expat: expat: Denial of Service via improper memory tracking │
+│                       │                 │          │          │                   │               │ in XML_ParserReset                                           │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-113351                  │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-115506 │          │          │                   │               │ expat: expat: Denial of Service via delayed entity           │
+│                       │                 │          │          │                   │               │ amplification detection                                      │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-115506                  │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-117610 │          │          │                   │               │ expat: expat: Denial of Service via NULL pointer dereference │
+│                       │                 │          │          │                   │               │ in external entity...                                        │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-117610                  │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-118370 │          │          │                   │               │ expat: expat: Denial of Service via integer overflow during  │
+│                       │                 │          │          │                   │               │ XML attribute parsing...                                     │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-118370                  │
+├───────────────────────┼─────────────────┤          │          ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ libncursesw6          │ CVE-2025-69720  │          │          │ 6.5+20250216-2    │               │ ncurses: ncurses: Buffer overflow vulnerability may lead to  │
+│                       │                 │          │          │                   │               │ arbitrary code execution.                                    │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2025-69720                   │
+├───────────────────────┼─────────────────┤          │          ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ libpython3.13-minimal │ CVE-2026-15308  │          │          │ 3.13.5-2+deb13u5  │               │ python: Python: CPU Denial of Service in HTML parser via     │
+│                       │                 │          │          │                   │               │ repeated unterminated...                                     │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-15308                   │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-19445  │          │          │                   │               │ python: Use-after-free of a server-side SSLContext when      │
+│                       │                 │          │          │                   │               │ sni_callback switches contexts                               │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-19445                   │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-19553  │          │          │                   │               │ python: python: Certificate verification bypass via missing  │
+│                       │                 │          │          │                   │               │ server_hostname validation in SSLContext.wrap_bio()          │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-19553                   │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-7210   │          │          │                   │               │ python: Python/Expat: Denial of Service via crafted XML      │
+│                       │                 │          │          │                   │               │ document                                                     │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-7210                    │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-82049  │          │          │                   │               │ python: Python tarfile module: File modification and content │
+│                       │                 │          │          │                   │               │ disclosure via crafted archives...                           │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-82049                   │
+├───────────────────────┼─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│ libpython3.13-stdlib  │ CVE-2026-15308  │          │          │                   │               │ python: Python: CPU Denial of Service in HTML parser via     │
+│                       │                 │          │          │                   │               │ repeated unterminated...                                     │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-15308                   │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-19445  │          │          │                   │               │ python: Use-after-free of a server-side SSLContext when      │
+│                       │                 │          │          │                   │               │ sni_callback switches contexts                               │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-19445                   │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-19553  │          │          │                   │               │ python: python: Certificate verification bypass via missing  │
+│                       │                 │          │          │                   │               │ server_hostname validation in SSLContext.wrap_bio()          │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-19553                   │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-7210   │          │          │                   │               │ python: Python/Expat: Denial of Service via crafted XML      │
+│                       │                 │          │          │                   │               │ document                                                     │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-7210                    │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-82049  │          │          │                   │               │ python: Python tarfile module: File modification and content │
+│                       │                 │          │          │                   │               │ disclosure via crafted archives...                           │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-82049                   │
+├───────────────────────┼─────────────────┤          │          ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ libsqlite3-0          │ CVE-2026-119373 │          │          │ 3.46.1-7+deb13u2  │               │ sqlite: sqlite: Denial of service via heap-based buffer      │
+│                       │                 │          │          │                   │               │ overflow in FTS5                                             │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-119373                  │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-119374 │          │          │                   │               │ sqlite: sqlite: Arbitrary code execution via corrupted FTS5  │
+│                       │                 │          │          │                   │               │ index                                                        │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-119374                  │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-119379 │          │          │                   │               │ sqlite: sqlite: Arbitrary code execution via crafted session │
+│                       │                 │          │          │                   │               │ changesets                                                   │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-119379                  │
+├───────────────────────┼─────────────────┤          │          ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ libssl3t64            │ CVE-2026-107494 │          │          │ 3.5.9-1~deb13u1   │               │ openssl: OpenSSL: Denial of Service via unbounded QUIC frame │
+│                       │                 │          │          │                   │               │ queueing                                                     │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-107494                  │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-124709 │          │          │                   │               │ openssl: openssl: Denial of Service via memory leak in QUIC  │
+│                       │                 │          │          │                   │               │ stream handling...                                           │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-124709                  │
+├───────────────────────┼─────────────────┤          │          ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ libtinfo6             │ CVE-2025-69720  │          │          │ 6.5+20250216-2    │               │ ncurses: ncurses: Buffer overflow vulnerability may lead to  │
+│                       │                 │          │          │                   │               │ arbitrary code execution.                                    │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2025-69720                   │
+├───────────────────────┼─────────────────┤          │          ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ libuuid1              │ CVE-2026-76642  │          │          │ 2.41.5-0+deb13u1  │               │ util-linux: util-linux: failed external mount helper still   │
+│                       │                 │          │          │                   │               │ runs privileged X-mount post-hooks                           │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-76642                   │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-78408  │          │          │                   │               │ util-linux: util-linux: nsenter --join-cgroup leaks root     │
+│                       │                 │          │          │                   │               │ cgroup migration authority                                   │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-78408                   │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-78409  │          │          │                   │               │ util-linux: util-linux: X-mount.subdir detached-tree         │
+│                       │                 │          │          │                   │               │ resolution can escape via intermediate symlinks              │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-78409                   │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-78410  │          │          │                   │               │ util-linux: util-linux: restricted bind mounts do not pin    │
+│                       │                 │          │          │                   │               │ the source, allowing X-mount.owner/group/mode...             │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-78410                   │
+├───────────────────────┼─────────────────┤          │          ├───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ python3.13-minimal    │ CVE-2026-15308  │          │          │ 3.13.5-2+deb13u5  │               │ python: Python: CPU Denial of Service in HTML parser via     │
+│                       │                 │          │          │                   │               │ repeated unterminated...                                     │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-15308                   │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-19445  │          │          │                   │               │ python: Use-after-free of a server-side SSLContext when      │
+│                       │                 │          │          │                   │               │ sni_callback switches contexts                               │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-19445                   │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-19553  │          │          │                   │               │ python: python: Certificate verification bypass via missing  │
+│                       │                 │          │          │                   │               │ server_hostname validation in SSLContext.wrap_bio()          │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-19553                   │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-7210   │          │          │                   │               │ python: Python/Expat: Denial of Service via crafted XML      │
+│                       │                 │          │          │                   │               │ document                                                     │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-7210                    │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-82049  │          │          │                   │               │ python: Python tarfile module: File modification and content │
+│                       │                 │          │          │                   │               │ disclosure via crafted archives...                           │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-82049                   │
+├───────────────────────┼─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│ python3.13-venv       │ CVE-2026-15308  │          │          │                   │               │ python: Python: CPU Denial of Service in HTML parser via     │
+│                       │                 │          │          │                   │               │ repeated unterminated...                                     │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-15308                   │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-19445  │          │          │                   │               │ python: Use-after-free of a server-side SSLContext when      │
+│                       │                 │          │          │                   │               │ sni_callback switches contexts                               │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-19445                   │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-19553  │          │          │                   │               │ python: python: Certificate verification bypass via missing  │
+│                       │                 │          │          │                   │               │ server_hostname validation in SSLContext.wrap_bio()          │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-19553                   │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-7210   │          │          │                   │               │ python: Python/Expat: Denial of Service via crafted XML      │
+│                       │                 │          │          │                   │               │ document                                                     │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-7210                    │
+│                       ├─────────────────┤          │          │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                       │ CVE-2026-82049  │          │          │                   │               │ python: Python tarfile module: File modification and content │
+│                       │                 │          │          │                   │               │ disclosure via crafted archives...                           │
+│                       │                 │          │          │                   │               │ https://avd.aquasec.com/nvd/cve-2026-82049                   │
+└───────────────────────┴─────────────────┴──────────┴──────────┴───────────────────┴───────────────┴──────────────────────────────────────────────────────────────┘
+
+📣 [34mNotices:[0m
+  - Version 0.76.2 of Trivy is now available, current version is 0.76.0
+
+To suppress version checks, run Trivy scans with the --skip-version-check flag
+
+ Container lab07-distroless-7hooxvfhuk-backend-1 Stopping 
+ Container lab07-distroless-7hooxvfhuk-backend-1 Stopped 
+ Container lab07-distroless-7hooxvfhuk-backend-1 Removing 
+ Container lab07-distroless-7hooxvfhuk-backend-1 Removed 
+ Container lab07-distroless-7hooxvfhuk-db-1 Stopping 
+ Container lab07-distroless-7hooxvfhuk-db-1 Stopped 
+ Container lab07-distroless-7hooxvfhuk-db-1 Removing 
+ Container lab07-distroless-7hooxvfhuk-db-1 Removed 
+ Volume lab07-distroless-7hooxvfhuk_pgdata Removing 
+ Network lab07-distroless-7hooxvfhuk_default Removing 
+ Volume lab07-distroless-7hooxvfhuk_pgdata Removed 
+ Network lab07-distroless-7hooxvfhuk_default Removed 

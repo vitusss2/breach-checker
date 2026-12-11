@@ -1,0 +1,3 @@
+lab 07 production image (optimization and security)
+:dev 227MB
+:przed 238MB

@@ -15,6 +15,7 @@ services:
       DB_NAME: ${POSTGRES_DB}
       DB_USER: ${POSTGRES_USER}
       DB_PASSWORD: ${POSTGRES_PASSWORD}
+      CACHE_SECRET: ${CACHE_SECRET}
     depends_on:
       db:
         condition: service_healthy

@@ -1,0 +1,42 @@
+zwykle sha256 nie chroniloby przed tym atakiem poniewaz atakujacy nadal moglby obliczyc sha1 popularnych hasel a nastepnie sha256 tych skrotow i porownac je z kluczami w redisie
+
+w przypadku hmac potrzebowalby dodatkowo tajnego klucza ktory jest znany tylko backendowi
+
+po zmianie tajnego klucza backend generowalby inne klucze dla tych samych skrotow przez co wystepowalby cache=miss
+
+nie stanowi to problemu poniewaz backend odczytalby dane z postgresql i zapisal nowe wpisy w redisie a stare wygaslyby po uplywie ttl
+
+
+
+
+
+
+
+[vitusss2@nixos:~/Downloads/put 2/vms/lab/breach-checker]$ docker compose exec redis redis-cli FLUSHDB
+OK
+
+[vitusss2@nixos:~/Downloads/put 2/vms/lab/breach-checker]$ curl -s -X POST http://localhost:8080/api/check \
+  -H "Content-Type: application/json" \
+  -d '{"hash":"7c4a8d09ca3762af61e59520943dc26494f8941b"}'
+{
+  "found": true
+}
+
+[vitusss2@nixos:~/Downloads/put 2/vms/lab/breach-checker]$ curl -s -X POST http://localhost:8080/api/check \
+  -H "Content-Type: application/json" \
+  -d '{"hash":"7c4a8d09ca3762af61e59520943dc26494f8941b"}'
+{
+  "found": true
+}
+
+[vitusss2@nixos:~/Downloads/put 2/vms/lab/breach-checker]$ docker compose exec redis redis-cli KEYS '*'
+1) "f983a3d688868412793ea5d9509fb105ee4ded54a1c468ff8455cf795c0a90b6"
+
+[vitusss2@nixos:~/Downloads/put 2/vms/lab/breach-checker]$ docker compose exec -T redis redis-cli --raw KEYS '*' | awk '{print length($0), $0}'
+64 f983a3d688868412793ea5d9509fb105ee4ded54a1c468ff8455cf795c0a90b6
+
+[vitusss2@nixos:~/Downloads/put 2/vms/lab/breach-checker]$ docker compose logs backend | grep "check: hash=" | tail -n 5
+backend-1  | check: hash=7c4a8... cache=niedostępny
+backend-1  | check: hash=7c4a8... cache=niedostępny
+backend-1  | check: hash=7c4a8... cache=miss
+backend-1  | check: hash=7c4a8... cache=hit

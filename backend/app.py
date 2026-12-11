@@ -6,6 +6,9 @@ import redis
 import requests
 from flask import Flask, jsonify, request
 
+import hmac
+import hashlib
+
 app = Flask(__name__)
 
 cache = redis.Redis(
@@ -15,6 +18,7 @@ cache = redis.Redis(
     socket_connect_timeout=1
 )
 CACHE_TTL = 300
+CACHE_SECRET = os.environ["CACHE_SECRET"].encode()
 LOG_URL = os.environ["LOG_URL"]
 
 
@@ -46,14 +50,19 @@ def find_in_db(h):
     finally:
         conn.close()
 
+def cache_key(h):
+    return hmac.new(CACHE_SECRET, h.encode(), hashlib.sha256).hexdigest()
+
+# python3 -c 'import secrets; print(secrets.token_hex(32))'
 
 def find_cached(h):
+    key = cache_key(h)
     try:
-        value = cache.get(h)
+        value = cache.get(key)
         if value is not None:
             return value == "1", "hit"
         found = find_in_db(h)
-        cache.set(h, "1" if found else "0", ex=CACHE_TTL)
+        cache.set(key, "1" if found else "0", ex=CACHE_TTL)
         return found, "miss"
     except redis.RedisError:
         return find_in_db(h), "niedostępny"

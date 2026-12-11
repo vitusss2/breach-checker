@@ -11,6 +11,7 @@ env:
   POSTGRES_DB: breachdb
   POSTGRES_USER: breach
   POSTGRES_PASSWORD: haslo-tylko-dla-ci
+  CACHE_SECRET: test-secret-only-for-ci
 
 jobs:
   test:

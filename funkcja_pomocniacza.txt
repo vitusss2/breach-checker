@@ -1,0 +1,6 @@
+check_hash() {
+    curl -sS -w " time: %{time_total}s\n" \
+        -X POST http://localhost:8080/api/check \
+        -H "Content-Type: application/json" \
+        -d "{\"hash\":\"${1:-7c4a8d09ca3762af61e59520943dc26494f8941b}\"}"
+}
