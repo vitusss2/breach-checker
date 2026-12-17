@@ -1,0 +1,24 @@
+apiVersion: networking.k8s.io/v1 # wersja api odpowiedzialnego za obiekty sieciowe
+kind: NetworkPolicy # rodzaj tworzonego obiektu
+metadata:
+  name: log-isolation # wlasna nazwa polityki
+
+spec:
+  podSelector: # wybor chronionych podow
+    matchLabels:
+      app: log # pody z app=log w kubectl get pods --show-labels
+
+  policyTypes:
+    - Ingress
+    - Egress
+  
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels:
+              app: backend
+      ports:
+        - protocol: TCP
+          port: 5001
+
+  egress: []
