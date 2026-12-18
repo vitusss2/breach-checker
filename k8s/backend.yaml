@@ -15,23 +15,20 @@ spec:
     spec:
       containers:
         - name: backend
-          image: breach-checker-backend:lab10
+          image: breach-checker-backend:lab11
           imagePullPolicy: Never
           securityContext: # defines the security settings of a container # hardening
             readOnlyRootFilesystem: true
             allowPrivilegeEscalation: false
             capabilities:
               drop: ["ALL"]
+          envFrom:
+            - configMapRef:
+                name: backend-config
           env:
             - name: CACHE_SECRET
               valueFrom:
                 secretKeyRef: { name: breach-checker, key: CACHE_SECRET }
-            - name: REDIS_HOST
-              value: redis
-            - name: LOG_URL
-              value: http://log:5001/log
-            - name: DB_HOST
-              value: db
             - name: DB_NAME
               valueFrom:
                 secretKeyRef: { name: breach-checker, key: POSTGRES_DB }
@@ -43,6 +40,16 @@ spec:
                 secretKeyRef: { name: breach-checker, key: POSTGRES_PASSWORD }
           ports:
             - containerPort: 5000
+          readinessProbe:             # gotowy = /health odpowiada 200 (baza działa); nie = Service pomija Pod
+            httpGet:
+              path: /health
+              port: 5000
+            periodSeconds: 5
+            timeoutSeconds: 3
+          livenessProbe:              # żywy = proces przyjmuje połączenia; nie = restart kontenera
+            tcpSocket:
+              port: 5000
+            periodSeconds: 10
           volumeMounts:
             - name: tmp
               mountPath: /tmp

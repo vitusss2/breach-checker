@@ -22,12 +22,13 @@ CACHE_SECRET = os.environ["CACHE_SECRET"].encode()
 LOG_URL = os.environ["LOG_URL"]
 
 
-def connect():
+def connect(**options):
     return psycopg2.connect(
         host=os.environ["DB_HOST"],
         dbname=os.environ["DB_NAME"],
         user=os.environ["DB_USER"],
         password=os.environ["DB_PASSWORD"],
+        **options,
     )
 
 
@@ -99,6 +100,16 @@ def check():
 
 @app.get("/health")
 def health():
+    # Gotowość = baza odpowiada i tabela jest czytelna; limity czasu, żeby sprawdzenie nie zawisło
+    try:
+        conn = connect(connect_timeout=2, options="-c statement_timeout=2000")
+        try:
+            with conn.cursor() as cur:
+                cur.execute("SELECT 1 FROM leaked_hashes LIMIT 1")
+        finally:
+            conn.close()
+    except psycopg2.Error:
+        return jsonify({"status": "brak bazy"}), 503
     return jsonify({"status": "ok"})
 
 
